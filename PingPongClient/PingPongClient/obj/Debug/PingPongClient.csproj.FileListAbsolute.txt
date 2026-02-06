@@ -1,0 +1,21 @@
+E:\Проекты VS\PingPongClient\PingPongClient\bin\Debug\PingPongClient.exe.config
+E:\Проекты VS\PingPongClient\PingPongClient\bin\Debug\PingPongClient.exe
+E:\Проекты VS\PingPongClient\PingPongClient\bin\Debug\PingPongClient.pdb
+E:\Проекты VS\PingPongClient\PingPongClient\obj\Debug\PingPongClient.csproj.AssemblyReference.cache
+E:\Проекты VS\PingPongClient\PingPongClient\obj\Debug\PingPongClient.Form1.resources
+E:\Проекты VS\PingPongClient\PingPongClient\obj\Debug\PingPongClient.Properties.Resources.resources
+E:\Проекты VS\PingPongClient\PingPongClient\obj\Debug\PingPongClient.csproj.GenerateResource.cache
+E:\Проекты VS\PingPongClient\PingPongClient\obj\Debug\PingPongClient.csproj.CoreCompileInputs.cache
+E:\Проекты VS\PingPongClient\PingPongClient\obj\Debug\PingPongClient.exe
+E:\Проекты VS\PingPongClient\PingPongClient\obj\Debug\PingPongClient.pdb
+C:\Users\User\Desktop\PingPongClient\PingPongClient\bin\Debug\PingPongClient.exe.config
+C:\Users\User\Desktop\PingPongClient\PingPongClient\bin\Debug\PingPongClient.exe
+C:\Users\User\Desktop\PingPongClient\PingPongClient\bin\Debug\PingPongClient.pdb
+C:\Users\User\Desktop\PingPongClient\PingPongClient\obj\Debug\PingPongClient.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\PingPongClient\PingPongClient\obj\Debug\PingPongClient.exe.config
+C:\Users\User\Desktop\PingPongClient\PingPongClient\obj\Debug\PingPongClient.Form1.resources
+C:\Users\User\Desktop\PingPongClient\PingPongClient\obj\Debug\PingPongClient.Properties.Resources.resources
+C:\Users\User\Desktop\PingPongClient\PingPongClient\obj\Debug\PingPongClient.csproj.GenerateResource.cache
+C:\Users\User\Desktop\PingPongClient\PingPongClient\obj\Debug\PingPongClient.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\PingPongClient\PingPongClient\obj\Debug\PingPongClient.exe
+C:\Users\User\Desktop\PingPongClient\PingPongClient\obj\Debug\PingPongClient.pdb
